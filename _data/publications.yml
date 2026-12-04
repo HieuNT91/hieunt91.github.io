@@ -1,3 +1,13 @@
+- title: "QUILL: Query-Induced Readout Leverage for Long-Context Cache Eviction"
+  authors: "Bao Nguyen, Hieu Trung Nguyen, Dimitris Tsaras, Ruifeng She, Wenao Ma and Xiaojin Fu"
+  venue: "AAAI"
+  year: 2027
+
+- title: "Budgeted KV-Cache Re-Packing for High-Fidelity Block Eviction"
+  authors: "Hieu Trung Nguyen, Bao Nguyen, Wenao Ma, Zhijian Hou, Pingping Zhang and Viet Anh Nguyen"
+  venue: "AAAI"
+  year: 2027
+
 - title: "Make Each Token Count: Towards Improving Long-Context Performance with KV Cache Eviction"
   authors: "Ngoc Bui, Hieu Trung Nguyen, Arman Cohan and Rex Ying"
   venue: "NeurIPS"
@@ -10,6 +20,8 @@
   venue: "EMNLP"
   year: 2026
   note: "Main"
+  paper: "https://aclanthology.org/2026.emnlp-main.848/"
+  code: "https://github.com/Xikai97/NTRL-Code"
 
 - title: "Adaptive Rollout Allocation for Online Reinforcement Learning with Verifiable Rewards"
   authors: "Hieu Trung Nguyen, Bao Nguyen, Wenao Ma, Yuzhi Zhao, Ruifeng She and Viet Anh Nguyen"

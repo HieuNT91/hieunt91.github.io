@@ -7,7 +7,9 @@ academic_services:
   - conference: ICML
     years: [2026, 2025]
   - conference: ICLR
-    years: [2026, 2025]
+    years: [2027, 2026, 2025]
+  - conference: AAAI
+    years: [2027]
   - conference: WWW
     years: [2025]
   - conference: NeurIPS
